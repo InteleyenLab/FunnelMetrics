@@ -10,8 +10,8 @@ Antes de lanzar una campaña conviene entender cómo las tasas de conversión ca
 
 - `src/index.ts`: función pura `calculateFunnel`.
 - `tests/funnel.test.js`: prueba del flujo comercial.
-- `index.html`: interfaz de exploración rápida.
 - Salida con tipos declarados y validación de valores negativos.
+- Sin interfaz web ni dependencia de API externa.
 
 ## Uso
 
