@@ -1,19 +1,28 @@
 # FunnelMetrics
 
-Calculadora sencilla para entender el impacto de las tasas de conversión sobre una campaña.
+Motor TypeScript para modelar embudos comerciales y métricas de adquisición.
 
-## Qué hace
+## Problema
 
-- Convierte visitas en leads y leads en ventas.
-- Calcula CAC, ingresos estimados y ROAS.
-- Permite probar escenarios cambiando las variables.
+Antes de lanzar una campaña conviene entender cómo las tasas de conversión cambian ventas, CAC, ingresos y ROAS.
+
+## Implementación
+
+- `src/index.ts`: función pura `calculateFunnel`.
+- `tests/funnel.test.js`: prueba del flujo comercial.
+- `index.html`: interfaz de exploración rápida.
+- Salida con tipos declarados y validación de valores negativos.
 
 ## Uso
 
-Abre [index.html](./index.html), introduce los supuestos y pulsa **Calcular embudo**.
+```bash
+npm install
+npm run build
+npm test
+```
 
-## Tecnologías
+## Stack
 
-HTML, CSS y JavaScript vanilla.
+TypeScript, Node.js y Node Test Runner.
 
-> Es una herramienta de planeación. Para decisiones reales conviene contrastar con CRM, analítica y datos de atribución.
+> Las métricas son escenarios. La atribución real requiere datos de CRM y analítica.
